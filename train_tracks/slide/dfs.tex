@@ -1,0 +1,63 @@
+% !TEX root = main.tex
+
+% ============================================================
+% SLIDE 7: SECTION 2 DIVIDER
+% ============================================================
+\SectionSlide{2}{PHẦN 2}{Phương pháp Backtracking\\và Lan truyền ràng buộc}{%
+  Từ tìm kiếm theo chiều sâu cơ sở (\texttt{DFS-Baseline}) đến\\
+  mô hình cạnh mảng 1D, lan truyền cục bộ và cắt chu trình $O(1)$%
+}
+
+% ============================================================
+% SLIDE 8: DFS-BASELINE PSEUDOCODE & LIMITATIONS
+% ============================================================
+\begin{frame}[t,subtitle={Tìm kiếm theo chiều sâu tuần tự từ $A \to B$ và các hạn chế cố hữu}]{Thuật toán cơ sở \texttt{DFS-Baseline}: Mã giả \& Hạn chế}
+  \vspace{-3pt}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.565\textwidth}
+      \begin{cardbox}[top=2.5pt,bottom=2.5pt,toptitle=2.5pt,bottomtitle=2pt,left=8pt]{Mã giả thuật toán (\texttt{solver\_v1.py})}
+        \fontsize{6.0}{7.6}\selectfont
+        \begin{algorithmic}[1]
+          \Function{DFS}{$i, j$}
+            \State $\text{visited}[i][j] \gets \text{True}$;\; $\text{row\_cnt}[i]\texttt{++}$;\; $\text{col\_cnt}[j]\texttt{++}$
+            \If{$\text{row\_cnt}[i] > r_i \;\lor\; \text{col\_cnt}[j] > c_j$}
+              \State Hoàn tác trạng thái;\; \Return $\text{False}$
+            \EndIf
+            \If{$(i, j) = B$}
+              \State \Return $(\text{row\_cnt} = r \;\land\; \text{col\_cnt} = c \;\land\; \text{khớp clues})$
+            \EndIf
+            \For{$d \in \{\st{U}, \st{D}, \st{L}, \st{R}\}$}
+              \State $(ni, nj) \gets$ ô kề hướng $d$
+              \If{hợp lệ $\land$ chưa thăm $\land$ hợp lệ \texttt{clues}}
+                \State Thêm $((i,j),(ni,nj))$ vào $\text{path\_edges}$
+                \If{$\Call{DFS}{ni, nj}$}
+                  \State \Return $\text{True}$
+                \EndIf
+                \State Xóa cạnh khỏi $\text{path\_edges}$
+              \EndIf
+            \EndFor
+            \State Hoàn tác trạng thái;\; \Return $\text{False}$
+          \EndFunction
+        \end{algorithmic}
+      \end{cardbox}
+    \end{column}
+    \begin{column}{0.415\textwidth}
+      \begin{cardbox}[top=2.5pt,bottom=2.5pt,toptitle=2.5pt,bottomtitle=2pt]{Đặc điểm tìm kiếm}
+        \fontsize{6.9}{8.5}\selectfont
+        \begin{itemize}\setlength{\itemsep}{1.5pt}
+          \item Đi tuần tự từng ô bắt đầu từ cổng $A$ cho đến khi chạm $B$.
+          \item Chỉ cắt tỉa khi vượt chỉ tiêu hàng/cột hoặc đi trái hướng gợi ý \texttt{clues}.
+        \end{itemize}
+      \end{cardbox}
+      \vspace{3pt}
+      \begin{mintbox}[top=2.5pt,bottom=2.5pt,toptitle=2.5pt,bottomtitle=2pt]{Hạn chế của \texttt{DFS-Baseline}}
+        \fontsize{6.9}{8.5}\selectfont
+        \begin{itemize}\setlength{\itemsep}{1.5pt}
+          \item Không suy diễn trước ô/cạnh bị ép $\Rightarrow$ vẫn thử đi vào nhánh chắc chắn cụt.
+          \item Không phát hiện vùng cô lập, chu trình con hay lệch chẵn lẻ.
+          \item Cây tìm kiếm bùng nổ theo hàm mũ từ cỡ lưới $8\times 8$ trở lên.
+        \end{itemize}
+      \end{mintbox}
+    \end{column}
+  \end{columns}
+\end{frame}

@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "direction_bits": {
+    "N": 2,
+    "E": 1,
+    "S": 8,
+    "W": 4
+  },
+  "id": "KD_Tracks_8x8_V1-B1-P3",
+  "difficulty": "hard",
+  "source": {
+    "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+    "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+    "number": 3,
+    "puzzle_page": 2,
+    "answer_page": 7
+  },
+  "input": {
+    "width": 8,
+    "height": 8,
+    "row_counts": [
+      5,
+      7,
+      8,
+      8,
+      5,
+      7,
+      6,
+      4
+    ],
+    "column_counts": [
+      2,
+      5,
+      6,
+      7,
+      8,
+      8,
+      7,
+      7
+    ],
+    "entrance": {
+      "row": 2,
+      "col": 0,
+      "side": "W"
+    },
+    "exit": {
+      "row": 7,
+      "col": 6,
+      "side": "S"
+    },
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        5,
+        null,
+        null,
+        null
+      ],
+      [
+        12,
+        null,
+        null,
+        null,
+        null,
+        null,
+        6,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        9,
+        null,
+        null,
+        5,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        10,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        9,
+        null
+      ]
+    ]
+  },
+  "expected_solution": [
+    [
+      0,
+      0,
+      0,
+      9,
+      5,
+      5,
+      5,
+      12
+    ],
+    [
+      0,
+      9,
+      12,
+      3,
+      5,
+      5,
+      12,
+      10
+    ],
+    [
+      12,
+      10,
+      10,
+      9,
+      12,
+      9,
+      6,
+      10
+    ],
+    [
+      3,
+      6,
+      3,
+      6,
+      3,
+      6,
+      9,
+      6
+    ],
+    [
+      0,
+      0,
+      9,
+      5,
+      5,
+      5,
+      6,
+      0
+    ],
+    [
+      0,
+      9,
+      6,
+      9,
+      12,
+      9,
+      5,
+      12
+    ],
+    [
+      0,
+      3,
+      5,
+      6,
+      10,
+      10,
+      0,
+      10
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3,
+      6,
+      9,
+      6
+    ]
+  ]
+}

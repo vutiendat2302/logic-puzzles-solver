@@ -1,0 +1,163 @@
+% !TEX root = main.tex
+
+% ============================================================
+% SLIDE 9: EDGE-BASED 1D MODELING & ADJACENCY LISTS
+% ============================================================
+\begin{frame}[t,subtitle={Thay ma trận 2D $(2R+1)\times(2C+1)$ bằng mảng phẳng 1D và danh sách liên thuộc hai chiều}]{Tối ưu cách cài đặt: Mô hình cạnh 1D \& Danh sách kề}
+  \vspace{-3pt}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{cardbox}[top=2pt,bottom=2pt,toptitle=2pt,bottomtitle=1.5pt]{1. Biến quyết định mảng 1D}
+        \fontsize{6.6}{8.1}\selectfont
+        \begin{itemize}\setlength{\itemsep}{1.2pt}
+          \item Đánh số $N = R \cdot C$ ô ($c = i \cdot C + j$) và $M = (R+1)C + R(C+1)$ cạnh (gồm cả cạnh biên).
+          \item \textbf{Biến quyết định duy nhất}: \texttt{edge\_state[M]} $\in \{-1, 0, 1\}$ (\st{UNKNOWN}, \st{EMPTY}, \st{TRACK}).
+          \item \textbf{Biến suy diễn}: \texttt{cell\_state[N]} $\in \{-1, 0, 1\}$ (\st{UNKNOWN}, \st{BLOCKED}, \st{USED}), tuyệt đối không phân nhánh trên ô.
+          \item Toàn bộ cạnh viền ngoài gán \st{EMPTY}, riêng 2 cổng \texttt{port\_A}, \texttt{port\_B} là \st{TRACK}.
+        \end{itemize}
+      \end{cardbox}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{cardbox}[top=2pt,bottom=2pt,toptitle=2pt,bottomtitle=1.5pt]{2. Danh sách cạnh kề \& ô kề}
+        \fontsize{6.6}{8.1}\selectfont
+        \begin{itemize}\setlength{\itemsep}{1.2pt}
+          \item Thay cho 2 ma trận cạnh / ô $(2R+1)\times(2C+1)$, dùng 2 danh sách liên thuộc bất biến:
+          \item \textbf{\texttt{cell\_edges[c]}}: trả về đúng 4 chỉ số cạnh bao quanh ô \texttt{c} \texttt{(top, bottom, left, right)}.
+          \item \textbf{\texttt{edge\_cells[e]}}: trả về 2 ô \texttt{(u, v)} nếu \texttt{e} là cạnh nội bộ, hoặc 1 ô \texttt{(u,)} nếu là cạnh viền ngoài.
+        \end{itemize}
+      \end{cardbox}
+      \vspace{2.5pt}
+      \begin{mintbox}[top=2pt,bottom=2pt,toptitle=2pt,bottomtitle=1.5pt]{Hiệu quả truy cập trực tiếp}
+        \fontsize{6.6}{8.0}\selectfont
+        Khi một ô hoặc cạnh đổi trạng thái, truy xuất thẳng các phần tử liên đới qua chỉ số mảng 1D mà không cần quy đổi tọa độ $(r, c)$ trên ma trận 2D.
+      \end{mintbox}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================
+% SLIDE 10: LOCAL CONSTRAINT PROPAGATION (CONCISE VERBAL RULES)
+% ============================================================
+\begin{frame}[t,subtitle={Kích hoạt lan truyền qua stack và các quy tắc suy diễn trực tiếp}]{Lan truyền ràng buộc cục bộ (\texttt{Propagate Local})}
+  \vspace{-3pt}
+  \begin{mintbox}[top=2pt,bottom=2pt,toptitle=2pt,bottomtitle=1.5pt]{Cơ chế kích hoạt (Stack)}
+    \fontsize{6.9}{8.4}\selectfont
+    Khi một ô hoặc cạnh chuyển từ \st{UNKNOWN} sang xác định (\st{USED}/\st{BLOCKED} ở ô; \st{TRACK}/\st{EMPTY} ở cạnh) $\Rightarrow$ đẩy ô kề, hàng và cột liên quan vào stack để suy diễn dây chuyền.
+  \end{mintbox}
+  \vspace{3pt}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{cardbox}[top=2.5pt,bottom=2.5pt,toptitle=2.5pt,bottomtitle=2pt]{Quy tắc suy diễn tại Ô}
+        \fontsize{6.8}{8.5}\selectfont
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item Có $\ge 1$ cạnh \st{TRACK} $\Rightarrow$ ô là \st{USED}.
+          \item Ô \st{USED} đã đủ 2 cạnh \st{TRACK} $\Rightarrow$ khóa các cạnh còn lại (\st{EMPTY}).
+          \item Ô \st{USED} chỉ còn đúng 2 cạnh mở (\st{TRACK} + \st{UNKNOWN} $=2$) $\Rightarrow$ ép hết thành \st{TRACK}.
+          \item Ô \st{UNKNOWN} chỉ còn $\le 1$ cạnh mở $\Rightarrow$ khóa ô (\st{BLOCKED}).
+        \end{itemize}
+      \end{cardbox}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{cardbox}[top=2.5pt,bottom=2.5pt,toptitle=2.5pt,bottomtitle=2pt]{Quy tắc suy diễn Hàng / Cột}
+        \fontsize{6.8}{8.5}\selectfont
+        \begin{itemize}\setlength{\itemsep}{2pt}
+          \item Ô gán \st{BLOCKED} $\Rightarrow$ khóa 4 cạnh quanh ô và giảm 1 ô \st{UNKNOWN} ở hàng \& cột đó (\texttt{row\_unk}, \texttt{col\_unk} $-1$).
+          \item \st{USED} $==$ \texttt{target} $\Rightarrow$ khóa hết ô \st{UNKNOWN} thành \st{BLOCKED}.
+          \item \st{USED} + \st{UNKNOWN} $==$ \texttt{target} $\Rightarrow$ ép hết ô \st{UNKNOWN} thành \st{USED}.
+          \item \st{USED} $>$ \texttt{target} hoặc \st{USED} + \st{UNKNOWN} $<$ \texttt{target} $\Rightarrow$ Mâu thuẫn.
+        \end{itemize}
+      \end{cardbox}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================
+% SLIDE 11: STEP-BY-STEP PROPAGATION EXAMPLE (STEP 1 -> STEP 6)
+% ============================================================
+\begin{frame}[t,subtitle={Theo dõi 6 bước suy diễn dây chuyền đầu tiên trên lưới KrazyDad $6\times 6$ (\#2, $K=17$)}]{Minh họa lan truyền: Step 1 $\rightarrow$ Step 6}
+  \vspace{-4pt}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.32\textwidth}
+      \begin{cardbox}[top=1.5pt,bottom=1.5pt,toptitle=1.5pt,bottomtitle=1pt,left=3pt,right=3pt,fonttitle=\bfseries\fontsize{6.3}{7.5}\selectfont]{Step 1: Khởi tạo cổng \& gợi ý}
+        \centering\includegraphics[height=50pt,page=1]{figures/step_1.pdf}
+      \end{cardbox}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \begin{cardbox}[top=1.5pt,bottom=1.5pt,toptitle=1.5pt,bottomtitle=1pt,left=3pt,right=3pt,fonttitle=\bfseries\fontsize{6.3}{7.5}\selectfont]{Step 2: Ô $(5,4)$ $\Rightarrow$ ép \st{USED}}
+        \centering\includegraphics[height=50pt,page=1]{figures/step_2.pdf}
+      \end{cardbox}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \begin{cardbox}[top=1.5pt,bottom=1.5pt,toptitle=1.5pt,bottomtitle=1pt,left=3pt,right=3pt,fonttitle=\bfseries\fontsize{6.3}{7.5}\selectfont]{Step 3: Ô $(1,0)$ $\Rightarrow$ ép \st{USED}}
+        \centering\includegraphics[height=50pt,page=1]{figures/step_3.pdf}
+      \end{cardbox}
+    \end{column}
+  \end{columns}
+  \vspace{2pt}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.32\textwidth}
+      \begin{cardbox}[top=1.5pt,bottom=1.5pt,toptitle=1.5pt,bottomtitle=1pt,left=3pt,right=3pt,fonttitle=\bfseries\fontsize{6.3}{7.5}\selectfont]{Step 4: Hàng 0 đủ $6$ $\Rightarrow$ \st{USED}}
+        \centering\includegraphics[height=50pt,page=1]{figures/step_4.pdf}
+      \end{cardbox}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \begin{cardbox}[top=1.5pt,bottom=1.5pt,toptitle=1.5pt,bottomtitle=1pt,left=3pt,right=3pt,fonttitle=\bfseries\fontsize{6.3}{7.5}\selectfont]{Step 5: Ô $(0,5)$ $\Rightarrow$ ép \st{TRACK}}
+        \centering\includegraphics[height=50pt,page=1]{figures/step_5.pdf}
+      \end{cardbox}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \begin{cardbox}[top=1.5pt,bottom=1.5pt,toptitle=1.5pt,bottomtitle=1pt,left=3pt,right=3pt,fonttitle=\bfseries\fontsize{6.3}{7.5}\selectfont]{Step 6: Ô $(1,5)$ $\Rightarrow$ ép \st{USED}}
+        \centering\includegraphics[height=50pt,page=1]{figures/step_6.pdf}
+      \end{cardbox}
+    \end{column}
+  \end{columns}
+  \vspace{1.5pt}
+  \begin{center}
+    {\fontsize{6.2}{7.4}\selectfont\color{MutedGray} \textbf{Chú giải:} Vàng = \st{USED} \quad|\quad Đỏ = \st{TRACK} cố định \quad|\quad Xanh lá = \st{TRACK} mới suy diễn \quad|\quad Dấu $\times$ = \st{EMPTY}}
+  \end{center}
+\end{frame}
+
+% ============================================================
+% SLIDE 12: OPTIMIZED DSU (ENDPOINT ARRAY) FOR SUBTOUR PRUNING
+% ============================================================
+\begin{frame}[t,subtitle={Nâng cấp từ Rollback Union-Find sang mảng đầu mút \texttt{other\_end[N]} trong $O(1)$ tuyệt đối}]{Cắt chu trình con bằng DSU tối ưu (\texttt{other\_end})}
+  \vspace{-3pt}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.44\textwidth}
+      \begin{cardbox}[top=2pt,bottom=2pt,toptitle=2pt,bottomtitle=1.5pt]{Ý tưởng: Mảng đầu mút $O(1)$}
+        \fontsize{6.5}{8.0}\selectfont
+        \begin{itemize}\setlength{\itemsep}{1.2pt}
+          \item \textbf{DSU chuẩn (\texttt{parent}, \texttt{size})}: mất $O(\log N)$ leo cây mỗi lần \texttt{find(u)}.
+          \item \textbf{Đặc trưng Train Tracks}: mọi ô bậc $\le 2$ $\Rightarrow$ mỗi thành phần liên thông luôn là đoạn đường đơn có 2 đầu mút $(p, q)$.
+          \item Chỉ cần 2 mảng 1D: \texttt{other\_end[c]} (khởi tạo $= c$) và \texttt{seg\_len[c]} (khởi tạo $= 1$).
+        \end{itemize}
+      \end{cardbox}
+      \vspace{2.5pt}
+      \begin{mintbox}[top=2pt,bottom=2pt,toptitle=2pt,bottomtitle=1.5pt]{Kiểm tra điều kiện kết thúc}
+        \raggedright\fontsize{6.5}{8.0}\selectfont
+        Khi không còn cạnh \st{UNKNOWN}, nghiệm hợp lệ $\iff \texttt{other\_end}[A] = B$ và $\texttt{seg\_len}[A] = K$ trong $O(1)$.
+      \end{mintbox}
+    \end{column}
+    \begin{column}{0.535\textwidth}
+      \begin{cardbox}[top=2pt,bottom=2pt,toptitle=2pt,bottomtitle=1.5pt,left=8pt]{Mã giả \texttt{MergeTrack(u, v)} khi gán \st{TRACK}}
+        \fontsize{6.0}{7.5}\selectfont
+        \begin{algorithmic}[1]
+          \Function{MergeTrack}{$u, v$}
+            \If{$\text{other\_end}[u] = v$} \Comment{chu trình con}
+              \State \Return $\text{False}$
+            \EndIf
+            \State $p \gets \text{other\_end}[u]$;\; $q \gets \text{other\_end}[v]$
+            \State $\text{new\_len} \gets \text{seg\_len}[p] + \text{seg\_len}[q]$
+            \If{$\{p, q\} = \{A, B\} \;\land\; \text{new\_len} < K$}
+              \State \Return $\text{False}$
+            \EndIf
+            \State Lưu trạng thái cũ của $p, q$ vào $\text{end\_trail}$
+            \State $\text{other\_end}[p] \gets q$;\; $\text{other\_end}[q] \gets p$
+            \State $\text{seg\_len}[p] \gets \text{new\_len}$;\; $\text{seg\_len}[q] \gets \text{new\_len}$
+            \State \Return $\text{True}$
+          \EndFunction
+        \end{algorithmic}
+      \end{cardbox}
+    \end{column}
+  \end{columns}
+\end{frame}

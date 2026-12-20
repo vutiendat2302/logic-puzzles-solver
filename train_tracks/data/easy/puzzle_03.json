@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "direction_bits": {
+    "N": 2,
+    "E": 1,
+    "S": 8,
+    "W": 4
+  },
+  "id": "KD_Tracks_5x5_V1-B1-P3",
+  "difficulty": "easy",
+  "source": {
+    "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+    "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+    "number": 3,
+    "puzzle_page": 1,
+    "answer_page": 7
+  },
+  "input": {
+    "width": 5,
+    "height": 5,
+    "row_counts": [
+      3,
+      2,
+      3,
+      4,
+      4
+    ],
+    "column_counts": [
+      2,
+      2,
+      5,
+      2,
+      5
+    ],
+    "entrance": {
+      "row": 2,
+      "col": 0,
+      "side": "W"
+    },
+    "exit": {
+      "row": 4,
+      "col": 3,
+      "side": "S"
+    },
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        12,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        9,
+        null
+      ]
+    ]
+  },
+  "expected_solution": [
+    [
+      0,
+      0,
+      9,
+      5,
+      12
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      10
+    ],
+    [
+      12,
+      0,
+      10,
+      0,
+      10
+    ],
+    [
+      3,
+      12,
+      10,
+      0,
+      10
+    ],
+    [
+      0,
+      3,
+      6,
+      9,
+      6
+    ]
+  ]
+}

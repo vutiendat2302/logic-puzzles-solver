@@ -1,0 +1,305 @@
+% !TEX root = main.tex
+
+\section{Giới thiệu và phát biểu bài toán}
+\begingroup
+
+% 45 giây
+% KrazyDad Hard, volume 1, book 1, #3. Đề cắt từ trang 2, lời giải từ trang 7.
+\begin{frame}{Giới thiệu bài toán Train Tracks}
+  Train Tracks là bài toán giải đố logic trên lưới ô vuông, trong đó
+  người chơi cần xây dựng một tuyến đường ray nối hai cổng $A$ và $B$.
+
+  \vspace{5pt}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \centering
+      \includegraphics[height=122pt]{figures/krazydad_hard_03_puzzle.pdf}\\[3pt]
+      {\bfseries\color{NavyDark}Đề bài}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \centering
+      \includegraphics[height=122pt]{figures/krazydad_hard_03_answer.pdf}\\[3pt]
+      {\bfseries\color{NavyDark}Lời giải}
+    \end{column}
+  \end{columns}
+
+  \vspace{5pt}
+  \begin{itemize}
+    \setlength{\itemsep}{2pt}
+    \item Số ô chứa ray trên mỗi hàng và cột phải đúng bằng chỉ tiêu.
+    \item Giữ nguyên các đoạn ray cho trước.
+    \item Đường ray phải liên tục, không phân nhánh và không tạo vòng kín.
+  \end{itemize}
+\end{frame}
+
+% 60 giây
+\begin{frame}{Phát biểu và mô hình hóa bài toán}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.43\textwidth}
+      \textbf{\color{NavyDark}Input}\par\smallskip
+      \small
+      Đồ thị lưới $R\times C$\\
+      Vị trí các đoạn ray cho trước\\
+      Hai đầu $A$ và $B$\\
+      Chỉ tiêu hàng và cột cho trước
+      \par\vspace{12pt}
+      \textbf{\color{NavyDark}Output}\par\smallskip
+      Một tuyến đường ray hợp lệ nối hai đầu $A$ và $B$,
+      \mbox{hoặc kết luận vô nghiệm.}
+    \end{column}
+    \begin{column}{0.535\textwidth}
+      \centering
+      \begin{tikzpicture}[x=23pt,y=23pt,
+        port/.style={font=\bfseries\scriptsize,text=NavyDark}]
+        \draw[CardBorder,semithick,step=23pt] (0,0) grid (3,3);
+        \draw[SlateBlue,dashed] (-0.58,3) -- (0,3) (2,0) -- (2,-0.53);
+        \draw[MintTitle,line width=2pt] (0,3) -- (0,1) -- (3,1) -- (3,0) -- (2,0);
+        \foreach \x in {0,...,3}
+          \foreach \y in {0,...,3}
+            \fill[NavyDark] (\x,\y) circle[radius=1.65pt];
+        \foreach \x/\y in {0/3,0/2,0/1,1/1,2/1,3/1,3/0,2/0}
+          \fill[MintTitle] (\x,\y) circle[radius=2.65pt];
+        \node[port,anchor=east] at (-0.58,3) {$A$};
+        \node[port,anchor=north] at (2,-0.53) {$B$};
+      \end{tikzpicture}
+      \par\vspace{5pt}
+      \parbox{0.9\linewidth}{\centering\fontsize{8.6}{11}\selectfont
+        Mỗi ô được coi là một đỉnh, hai ô kề nhau theo chiều ngang hoặc
+        chiều dọc được nối bởi một cạnh.\par}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 25 giây
+\begin{frame}{Biến quyết định và mục tiêu bài toán}
+  $V$ là tập các ô. $E$ gồm các cạnh nối hai ô kề nhau và hai cạnh
+  $e_A$, $e_B$ nối ra ngoài tại hai cổng.
+  \par\vspace{9pt}
+  {\fontsize{12}{15}\selectfont
+    \[
+      \begin{aligned}
+        x_v &=
+        \begin{cases}
+          1 & \text{nếu ô }v\text{ chứa đường ray},\\
+          0 & \text{nếu ô }v\text{ không chứa đường ray},
+        \end{cases}
+        && v\in V,\\[12pt]
+        y_e &=
+        \begin{cases}
+          1 & \text{nếu cạnh }e\text{ có đường ray đi qua},\\
+          0 & \text{nếu cạnh }e\text{ không có đường ray đi qua},
+        \end{cases}
+        && e\in E.
+      \end{aligned}
+    \]
+  }
+  \vspace{9pt}
+  \textbf{\color{NavyDark}Mục tiêu bài toán}\par\smallskip
+  Tìm bộ giá trị $(x,y)$ thỏa mãn toàn bộ hệ ràng buộc.
+\end{frame}
+
+% 30 giây
+\begin{frame}{Các điều kiện và ràng buộc}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.68\textwidth}
+      \textbf{\color{NavyDark}1. Ràng buộc bậc của đỉnh}\par\medskip
+      $\displaystyle \sum_{e\ni v} y_e=2x_v\qquad (v\in V)$
+    \end{column}
+    \begin{column}{0.27\textwidth}
+      \centering
+      \begin{tikzpicture}[x=17pt,y=17pt]
+        \draw[fill=CardBg,draw=CardBorder] (0,0) rectangle (1,1);
+        \fill[CardBg] (1.65,0) rectangle (4.65,1);
+        \fill[MintBg] (2.65,0) rectangle (3.65,1);
+        \draw[CardBorder] (1.65,0) rectangle (4.65,1)
+          (2.65,0) -- (2.65,1) (3.65,0) -- (3.65,1);
+        \draw[MintTitle,thick,line cap=round] (2.15,0.5) -- (4.15,0.5);
+        \fill[MintTitle] (3.15,0.5) circle[radius=1.6pt];
+        \node[font=\scriptsize,anchor=north] at (0.5,-0.02) {Bậc $0$};
+        \node[font=\scriptsize,anchor=north] at (3.15,-0.02) {Bậc $2$};
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+  \par\vspace{4pt}
+  {\color{CardBorder}\hrule height 0.5pt}
+  \vspace{4pt}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.68\textwidth}
+      \textbf{\color{NavyDark}2. Ràng buộc số ô chứa ray theo hàng}\par\medskip
+      $\displaystyle \sum_{j=1}^{C}x_{ij}=r_i\qquad (i=1,\ldots,R)$\par\smallskip
+      {\small Hàng $i$ có đúng $r_i$ ô chứa ray.}
+    \end{column}
+    \begin{column}{0.27\textwidth}
+      \centering
+      \begin{tikzpicture}[x=10.5pt,y=10.5pt]
+        \fill[CardBg] (0,0) rectangle (4,4);
+        \fill[white] (0,0) rectangle (2,1);
+        \fill[MintHeader] (2,0) rectangle (4,1);
+        \draw[CardBorder,step=10.5pt] (0,0) grid (4,4);
+        \draw[SlateBlue,semithick] (0,0) rectangle (4,1);
+        \foreach \x/\cellstate in {0.5/0,1.5/0,2.5/1,3.5/1}
+          \node[NavyDark,font=\scriptsize] at (\x,0.5) {$\cellstate$};
+        \node[anchor=west,text=MintTitle,font=\scriptsize] at (4,0.5) {$r_i=2$};
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+  \par\vspace{4pt}
+  {\color{CardBorder}\hrule height 0.5pt}
+  \vspace{4pt}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.68\textwidth}
+      \textbf{\color{NavyDark}3. Ràng buộc số ô chứa ray theo cột}\par\medskip
+      $\displaystyle \sum_{i=1}^{R}x_{ij}=c_j\qquad (j=1,\ldots,C)$\par\smallskip
+      {\small Cột $j$ có đúng $c_j$ ô chứa ray.}
+    \end{column}
+    \begin{column}{0.27\textwidth}
+      \centering
+      \begin{tikzpicture}[x=10.5pt,y=10.5pt]
+        \fill[CardBg] (0,0) rectangle (4,4);
+        \fill[white] (0,0) rectangle (1,1);
+        \fill[MintHeader] (0,1) rectangle (1,4);
+        \draw[CardBorder,step=10.5pt] (0,0) grid (4,4);
+        \draw[SlateBlue,semithick] (0,0) rectangle (1,4);
+        \foreach \y/\cellstate in {0.5/0,1.5/1,2.5/1,3.5/1}
+          \node[NavyDark,font=\scriptsize] at (0.5,\y) {$\cellstate$};
+        \node[anchor=east,text=MintTitle,font=\scriptsize] at (0,2) {$c_j=3$};
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 20 giây
+\begin{frame}{Các điều kiện và ràng buộc}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.68\textwidth}
+      \textbf{\color{NavyDark}4. Bảo toàn gợi ý}\par\medskip
+      $y_e=1\qquad(e\in E_{\text{gợi ý}})$\par\smallskip
+      {\small Các cạnh đường ray được cho trước phải xuất hiện trong lời giải.}
+    \end{column}
+    \begin{column}{0.27\textwidth}
+      \centering
+      \begin{tikzpicture}[x=18pt,y=18pt]
+        \path[use as bounding box] (-0.5,-0.5) rectangle (3.5,3.5);
+        \fill[CardBg] (0,0) rectangle (3,3);
+        \fill[MintBg] (1,1) rectangle (2,2);
+        \draw[CardBorder,step=18pt] (0,0) grid (3,3);
+        \draw[SlateBlue,semithick] (1,1) rectangle (2,2);
+        \draw[MintTitle,line width=1.6pt,line cap=round,rounded corners=4pt]
+          (0.5,1.5) -- (1.5,1.5) -- (1.5,2.5);
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+  \par\vspace{8pt}
+  {\color{CardBorder}\hrule height 0.5pt}
+  \vspace{8pt}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.68\textwidth}
+      \textbf{\color{NavyDark}5. Tính liên thông}\par\medskip
+      $\displaystyle\sum_{e\in Q}y_e\le |Q|-1$
+      \quad{\small ($Q$ là tập cạnh của một chu trình)}
+      \par\smallskip
+      {\small Toàn bộ đường ray phải tạo thành một đường đi đơn từ $A$ đến $B$,
+      không tồn tại chu trình tách rời.}
+    \end{column}
+    \begin{column}{0.27\textwidth}
+      \centering
+      \begin{tikzpicture}[x=14pt,y=14pt]
+        \fill[CardBg] (0,0) rectangle (4,4);
+        \draw[CardBorder,step=14pt] (0,0) grid (4,4);
+        \draw[MintTitle,line width=1.6pt,line cap=round,rounded corners=3pt]
+          (-0.3,3.5) -- (2.5,3.5) -- (2.5,2.5) --
+          (3.5,2.5) -- (3.5,-0.3);
+        \node[NavyDark,font=\scriptsize,anchor=east] at (-0.3,3.5) {$A$};
+        \node[NavyDark,font=\scriptsize,anchor=north] at (3.5,-0.3) {$B$};
+        \draw[AccentRed,thick,dashed] (0.5,0.5) rectangle (1.5,1.5);
+        \node[font=\small\bfseries,text=AccentRed] at (1,1) {$\times$};
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 40 giây
+\begin{frame}{Bộ dữ liệu và tiêu chí đánh giá}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \textbf{\color{NavyDark}KrazyDad}\par\medskip
+      \small
+      \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}cccc@{}}
+        Easy & Medium & Hard & Expert \\[2pt]
+        $5\times5$ & $6\times6$ & $8\times8$ & $8\times10$
+      \end{tabular*}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{\color{NavyDark}Dữ liệu nhóm tự xây dựng}\par\medskip
+      \small Lưới từ $10\times10$ đến $30\times30$.
+      \par\smallskip
+      Gồm bài có nghiệm và vô nghiệm.
+    \end{column}
+  \end{columns}
+  \par\vspace{15pt}
+  \begin{mintbox}[fontupper=\fontsize{9.5}{13}\selectfont,top=6pt,bottom=6pt]{Tiêu chí đánh giá}
+    \begin{itemize}
+      \setlength{\itemsep}{4pt}
+      \item Tính đúng đắn của lời giải
+      \item Thời gian thực thi
+      \item Số nút tìm kiếm
+    \end{itemize}
+  \end{mintbox}
+\end{frame}
+
+% 40 giây
+\begin{frame}{Hướng tiếp cận giải quyết bài toán}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.321\textwidth}
+      \centering
+      \textbf{\color{NavyDark}DFS-Baseline}\par\medskip
+      \small
+      \begin{tikzpicture}[x=21pt,y=17pt]
+        \path[use as bounding box] (-1.6,-0.15) rectangle (1.6,1.7);
+        \draw[CardBorder,semithick]
+          (0,1.45) -- (-0.9,0.77) -- (-1.35,0.1)
+          (0,1.45) -- (0.9,0.77) -- (1.35,0.1);
+        \draw[MintTitle,semithick] (0,1.45) -- (0.9,0.77) -- (0.52,0.1);
+        \foreach \x/\y in {-0.9/0.77,-1.35/0.1,1.35/0.1}
+          \fill[SlateBlue] (\x,\y) circle[radius=2pt];
+        \foreach \x/\y in {0/1.45,0.9/0.77,0.52/0.1}
+          \fill[MintTitle] (\x,\y) circle[radius=2pt];
+      \end{tikzpicture}
+      \par\smallskip
+      \textbf{Tìm kiếm quay lui}
+    \end{column}
+    \begin{column}{0.321\textwidth}
+      \centering
+      \textbf{\color{NavyDark}FastEdge-CP}\par\medskip
+      \small
+      \begin{tikzpicture}[x=21pt,y=17pt]
+        \path[use as bounding box] (0,-0.15) rectangle (3.2,1.7);
+        \draw[CardBorder] (0.15,0.22) rectangle (1.15,1.24)
+          (2.05,0.22) rectangle (3.05,1.24);
+        \draw[MintTitle,thick] (1.15,0.22) -- (1.15,1.24)
+          (2.05,0.22) -- (2.05,1.24);
+        \node[font=\scriptsize] at (0.64,0.73) {$1$};
+        \node[font=\scriptsize] at (2.56,0.73) {$1$};
+        \draw[-{Stealth[length=4pt]},SlateBlue] (1.28,0.73) -- (1.92,0.73);
+      \end{tikzpicture}
+      \par\smallskip
+      \textbf{Lan truyền ràng buộc}
+    \end{column}
+    \begin{column}{0.321\textwidth}
+      \centering
+      \textbf{\color{NavyDark}AG-B\&C}\par\medskip
+      \small
+      \begin{tikzpicture}[x=17pt,y=17pt]
+        \path[use as bounding box] (-0.1,-0.15) rectangle (3.62,1.7);
+        \draw[MintTitle,very thick,line cap=round,line join=round]
+          (0.15,0.2) -- (0.15,1.25) -- (1.48,1.25);
+        \draw[AccentRed,dashed,semithick] (2.1,0.31) rectangle (3.31,1.25);
+        \draw[AccentRed,semithick] (2.14,0.25) -- (3.29,1.31);
+      \end{tikzpicture}
+      \par\smallskip
+      \textbf{MILP và Branch-and-Cut}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\endgroup

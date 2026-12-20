@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "direction_bits": {
+    "N": 2,
+    "E": 1,
+    "S": 8,
+    "W": 4
+  },
+  "id": "KD_Tracks_4x4_V1-B1-P3",
+  "difficulty": "beginner",
+  "source": {
+    "url": "https://krazydad.com/play/tracks/?kind=Tracks_4x4&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+    "pdf": "docs/TRACKS_beginner_v1_b001.pdf",
+    "number": 3,
+    "puzzle_page": 2,
+    "answer_page": 4
+  },
+  "input": {
+    "width": 4,
+    "height": 4,
+    "row_counts": [
+      4,
+      3,
+      1,
+      4
+    ],
+    "column_counts": [
+      3,
+      3,
+      2,
+      4
+    ],
+    "entrance": {
+      "row": 0,
+      "col": 0,
+      "side": "W"
+    },
+    "exit": {
+      "row": 3,
+      "col": 0,
+      "side": "S"
+    },
+    "givens": [
+      [
+        12,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        9,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "expected_solution": [
+    [
+      12,
+      9,
+      5,
+      12
+    ],
+    [
+      3,
+      6,
+      0,
+      10
+    ],
+    [
+      0,
+      0,
+      0,
+      10
+    ],
+    [
+      9,
+      5,
+      5,
+      6
+    ]
+  ]
+}

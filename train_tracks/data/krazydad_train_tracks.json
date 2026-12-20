@@ -1,0 +1,3389 @@
+{
+  "schema_version": 1,
+  "direction_bits": {
+    "N": 2,
+    "E": 1,
+    "S": 8,
+    "W": 4
+  },
+  "cases": [
+    {
+      "id": "KD_Tracks_4x4_V1-B1-P1",
+      "difficulty": "beginner",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_4x4&volumeNumber=1&bookNumber=1&puzzleNumber=1",
+        "pdf": "docs/TRACKS_beginner_v1_b001.pdf",
+        "number": 1,
+        "puzzle_page": 1,
+        "answer_page": 4
+      },
+      "input": {
+        "width": 4,
+        "height": 4,
+        "row_counts": [1, 1, 4, 2],
+        "column_counts": [3, 1, 2, 2],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 3,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 0],
+        [10, 0, 0, 0],
+        [3, 5, 5, 12],
+        [0, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_4x4_V1-B1-P2",
+      "difficulty": "beginner",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_4x4&volumeNumber=1&bookNumber=1&puzzleNumber=2",
+        "pdf": "docs/TRACKS_beginner_v1_b001.pdf",
+        "number": 2,
+        "puzzle_page": 1,
+        "answer_page": 4
+      },
+      "input": {
+        "width": 4,
+        "height": 4,
+        "row_counts": [3, 3, 2, 4],
+        "column_counts": [3, 3, 2, 4],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 3,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null],
+          [null, null, null, null],
+          [6, null, null, null],
+          [9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12],
+        [9, 6, 0, 10],
+        [6, 0, 0, 10],
+        [9, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_4x4_V1-B1-P3",
+      "difficulty": "beginner",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_4x4&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+        "pdf": "docs/TRACKS_beginner_v1_b001.pdf",
+        "number": 3,
+        "puzzle_page": 2,
+        "answer_page": 4
+      },
+      "input": {
+        "width": 4,
+        "height": 4,
+        "row_counts": [4, 3, 1, 4],
+        "column_counts": [3, 3, 2, 4],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 3,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null],
+          [9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 9, 5, 12],
+        [3, 6, 0, 10],
+        [0, 0, 0, 10],
+        [9, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_4x4_V1-B1-P4",
+      "difficulty": "beginner",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_4x4&volumeNumber=1&bookNumber=1&puzzleNumber=4",
+        "pdf": "docs/TRACKS_beginner_v1_b001.pdf",
+        "number": 4,
+        "puzzle_page": 2,
+        "answer_page": 4
+      },
+      "input": {
+        "width": 4,
+        "height": 4,
+        "row_counts": [4, 1, 3, 4],
+        "column_counts": [3, 3, 2, 4],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 3,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [5, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null],
+          [10, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [5, 5, 5, 12],
+        [0, 0, 0, 10],
+        [9, 12, 0, 10],
+        [10, 3, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_4x4_V1-B1-P5",
+      "difficulty": "beginner",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_4x4&volumeNumber=1&bookNumber=1&puzzleNumber=5",
+        "pdf": "docs/TRACKS_beginner_v1_b001.pdf",
+        "number": 5,
+        "puzzle_page": 3,
+        "answer_page": 4
+      },
+      "input": {
+        "width": 4,
+        "height": 4,
+        "row_counts": [3, 1, 4, 4],
+        "column_counts": [3, 3, 4, 2],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 3,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [5, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null],
+          [10, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [5, 5, 12, 0],
+        [0, 0, 10, 0],
+        [9, 12, 3, 12],
+        [10, 3, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_4x4_V1-B1-P6",
+      "difficulty": "beginner",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_4x4&volumeNumber=1&bookNumber=1&puzzleNumber=6",
+        "pdf": "docs/TRACKS_beginner_v1_b001.pdf",
+        "number": 6,
+        "puzzle_page": 3,
+        "answer_page": 4
+      },
+      "input": {
+        "width": 4,
+        "height": 4,
+        "row_counts": [4, 3, 2, 1],
+        "column_counts": [2, 2, 3, 3],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 3,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 9, 5, 12],
+        [3, 6, 0, 10],
+        [0, 0, 9, 6],
+        [0, 0, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P1",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=1",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 1,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [2, 1, 1, 5, 5],
+        "column_counts": [3, 5, 2, 2, 2],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [5, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [5, 12, 0, 0, 0],
+        [0, 10, 0, 0, 0],
+        [0, 10, 0, 0, 0],
+        [9, 6, 9, 5, 12],
+        [3, 5, 6, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P2",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=2",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 2,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [5, 2, 1, 5, 5],
+        "column_counts": [4, 3, 3, 3, 5],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [6, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, 12, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 5, 5, 12],
+        [6, 0, 0, 0, 10],
+        [0, 0, 0, 0, 10],
+        [9, 5, 5, 12, 10],
+        [3, 5, 12, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P3",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 3,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 2, 3, 4, 4],
+        "column_counts": [2, 2, 5, 2, 5],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [12, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 9, 5, 12],
+        [0, 0, 10, 0, 10],
+        [12, 0, 10, 0, 10],
+        [3, 12, 10, 0, 10],
+        [0, 3, 6, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P4",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=4",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 4,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [4, 3, 3, 3, 5],
+        "column_counts": [5, 1, 5, 2, 5],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 9, 5, 12],
+        [10, 0, 10, 0, 10],
+        [10, 0, 10, 0, 10],
+        [10, 0, 10, 0, 10],
+        [3, 5, 6, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P5",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=5",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 5,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 5, 5, 5, 3],
+        "column_counts": [4, 3, 4, 5, 5],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null],
+          [null, null, null, null, null],
+          [null, 3, null, 12, null],
+          [null, null, null, null, null],
+          [null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 9, 12],
+        [10, 9, 5, 6, 10],
+        [10, 3, 5, 12, 10],
+        [3, 5, 5, 6, 10],
+        [0, 0, 9, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P6",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=6",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 6,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [4, 4, 3, 3, 3],
+        "column_counts": [2, 5, 3, 5, 2],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, 12, null, null],
+          [null, null, null, null, null],
+          [12, null, null, null, null],
+          [null, null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12],
+        [0, 3, 12, 9, 6],
+        [0, 9, 6, 10, 0],
+        [12, 10, 0, 10, 0],
+        [3, 6, 0, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P7",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=7",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 7,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [4, 2, 2, 5, 5],
+        "column_counts": [2, 5, 3, 3, 5],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [5, null, null, null, null],
+          [9, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12],
+        [0, 10, 0, 0, 10],
+        [0, 10, 0, 0, 10],
+        [5, 6, 9, 12, 10],
+        [9, 5, 6, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P8",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=8",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 8,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 2, 3, 4, 5],
+        "column_counts": [2, 1, 5, 4, 5],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [12, null, null, 3, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 9, 5, 12],
+        [0, 0, 10, 0, 10],
+        [0, 0, 10, 9, 6],
+        [12, 0, 10, 3, 12],
+        [3, 5, 6, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P9",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=9",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 9,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [1, 4, 3, 4, 2],
+        "column_counts": [2, 3, 3, 4, 2],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, 5, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 0, 0],
+        [3, 5, 5, 12, 0],
+        [0, 9, 5, 6, 0],
+        [0, 3, 5, 5, 12],
+        [0, 0, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P10",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=10",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 10,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [4, 2, 3, 5, 3],
+        "column_counts": [2, 5, 3, 3, 4],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [6, null, null, null, null],
+          [null, null, null, 12, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12],
+        [0, 10, 0, 0, 10],
+        [9, 6, 0, 0, 10],
+        [6, 9, 5, 5, 6],
+        [0, 3, 5, 12, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P11",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=11",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 11,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [4, 4, 4, 2, 2],
+        "column_counts": [1, 3, 3, 5, 4],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, 12, null, null],
+          [5, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12],
+        [0, 3, 12, 9, 6],
+        [5, 5, 6, 10, 0],
+        [0, 0, 0, 3, 12],
+        [0, 0, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P12",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=12",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 12,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 3, 4, 5, 4],
+        "column_counts": [2, 5, 5, 5, 2],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, 12, null, null],
+          [null, null, null, null, null],
+          [12, null, null, null, null],
+          [null, null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12, 0],
+        [0, 3, 12, 10, 0],
+        [0, 9, 6, 3, 12],
+        [12, 3, 12, 9, 6],
+        [3, 5, 6, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P13",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=13",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 13,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [4, 4, 5, 4, 4],
+        "column_counts": [2, 4, 5, 5, 5],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, 3, null, null],
+          [null, null, null, null, null],
+          [6, null, null, 5, null],
+          [null, 9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 12, 9, 12],
+        [0, 10, 3, 6, 10],
+        [9, 6, 9, 5, 6],
+        [6, 0, 3, 5, 12],
+        [0, 9, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P14",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=14",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 14,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [5, 4, 5, 3, 4],
+        "column_counts": [5, 3, 4, 5, 4],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [6, null, null, 6, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 12, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 12, 9, 12],
+        [6, 0, 3, 6, 10],
+        [9, 5, 5, 12, 10],
+        [10, 0, 0, 3, 6],
+        [3, 5, 5, 12, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P15",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=15",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 15,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 4, 4, 2, 2],
+        "column_counts": [2, 3, 3, 5, 2],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [12, null, 9, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12, 0],
+        [12, 10, 9, 6, 0],
+        [3, 6, 3, 12, 0],
+        [0, 0, 0, 3, 12],
+        [0, 0, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P16",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=16",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 16,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 2, 3, 5, 4],
+        "column_counts": [2, 5, 3, 5, 2],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, 9, null, null],
+          [12, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12, 0],
+        [0, 10, 0, 10, 0],
+        [0, 10, 9, 6, 0],
+        [12, 10, 3, 5, 12],
+        [3, 6, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P17",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=17",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 17,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [2, 2, 5, 4, 5],
+        "column_counts": [5, 5, 3, 2, 3],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [6, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 0, 0, 0],
+        [6, 10, 0, 0, 0],
+        [9, 6, 9, 5, 12],
+        [10, 9, 6, 0, 10],
+        [3, 6, 9, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P18",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=18",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 18,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [2, 5, 3, 3, 3],
+        "column_counts": [1, 1, 4, 5, 5],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [5, null, null, null, null],
+          [null, null, null, 12, null],
+          [null, null, null, null, null],
+          [null, null, 10, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 0, 9, 12],
+        [5, 5, 5, 6, 10],
+        [0, 0, 9, 12, 10],
+        [0, 0, 10, 10, 10],
+        [0, 0, 10, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P19",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=19",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 19,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [5, 5, 4, 3, 5],
+        "column_counts": [4, 5, 4, 4, 5],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [6, 10, null, null, 10],
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [10, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 9, 5, 12],
+        [6, 10, 3, 12, 10],
+        [0, 3, 5, 6, 10],
+        [9, 12, 0, 0, 10],
+        [10, 3, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P20",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=20",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 20,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [2, 5, 4, 5, 4],
+        "column_counts": [4, 3, 3, 5, 5],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 6, null],
+          [6, null, null, null, null],
+          [9, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 0, 9, 12],
+        [9, 5, 12, 10, 10],
+        [10, 0, 3, 6, 10],
+        [6, 9, 5, 12, 10],
+        [9, 6, 0, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P21",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=21",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 21,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 3, 5, 3, 2],
+        "column_counts": [1, 1, 5, 5, 4],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [null, null, null, 9, null],
+          [5, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 12, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 9, 5, 12],
+        [0, 0, 10, 9, 6],
+        [5, 5, 6, 3, 12],
+        [0, 0, 9, 5, 6],
+        [0, 0, 3, 12, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P22",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=22",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 22,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [2, 5, 3, 3, 3],
+        "column_counts": [1, 1, 4, 5, 5],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null],
+          [5, null, null, null, null],
+          [null, null, null, 6, null],
+          [null, null, null, null, null],
+          [null, null, 10, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 0, 9, 12],
+        [5, 5, 12, 10, 10],
+        [0, 0, 3, 6, 10],
+        [0, 0, 9, 12, 10],
+        [0, 0, 10, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P23",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=23",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 23,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [3, 5, 3, 3, 3],
+        "column_counts": [2, 1, 4, 5, 5],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 6, null],
+          [null, null, null, null, null],
+          [null, null, 10, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 9, 12],
+        [3, 5, 12, 10, 10],
+        [0, 0, 3, 6, 10],
+        [0, 0, 9, 12, 10],
+        [0, 0, 10, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_5x5_V1-B1-P24",
+      "difficulty": "easy",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_5x5&volumeNumber=1&bookNumber=1&puzzleNumber=24",
+        "pdf": "docs/TRACKS_easy_v1_b001.pdf",
+        "number": 24,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 5,
+        "height": 5,
+        "row_counts": [1, 1, 4, 5, 5],
+        "column_counts": [5, 3, 3, 3, 2],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 4,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null],
+          [null, null, null, null, null],
+          [10, null, null, null, null],
+          [null, null, null, null, null],
+          [null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 0, 0],
+        [10, 0, 0, 0, 0],
+        [10, 9, 5, 12, 0],
+        [10, 3, 12, 3, 12],
+        [3, 5, 6, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P1",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=1",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 1,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 6, 1, 6, 4, 1],
+        "column_counts": [5, 2, 2, 4, 5, 4],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [10, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 9, 5, 12],
+        [3, 5, 5, 6, 9, 6],
+        [0, 0, 0, 0, 10, 0],
+        [9, 5, 5, 12, 3, 12],
+        [10, 0, 0, 3, 5, 6],
+        [10, 0, 0, 0, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P2",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=2",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 2,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [6, 4, 2, 1, 1, 3],
+        "column_counts": [3, 2, 2, 2, 2, 6],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [6, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 9, 5, 5, 12],
+        [10, 3, 6, 0, 0, 10],
+        [6, 0, 0, 0, 0, 10],
+        [0, 0, 0, 0, 0, 10],
+        [0, 0, 0, 0, 0, 10],
+        [0, 0, 0, 9, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P3",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 3,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [5, 4, 4, 3, 4, 1],
+        "column_counts": [1, 5, 3, 6, 3, 3],
+        "entrance": {
+          "row": 4,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, 12, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, 12, null, null, null],
+          [5, null, null, null, null, null],
+          [null, null, null, 10, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12, 9, 12],
+        [0, 10, 0, 3, 6, 10],
+        [0, 10, 0, 9, 5, 6],
+        [0, 3, 12, 10, 0, 0],
+        [5, 5, 6, 10, 0, 0],
+        [0, 0, 0, 10, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P4",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=4",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 4,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [2, 3, 6, 6, 6, 3],
+        "column_counts": [4, 4, 6, 6, 3, 3],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [12, null, null, null, null, null],
+          [null, null, 10, null, null, null],
+          [null, null, null, 9, null, null],
+          [null, null, null, null, null, null],
+          [null, 9, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 9, 12, 0, 0],
+        [12, 0, 10, 10, 0, 0],
+        [3, 12, 10, 3, 5, 12],
+        [9, 6, 10, 9, 12, 10],
+        [3, 5, 6, 10, 3, 6],
+        [0, 9, 5, 6, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P5",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=5",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 5,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 4, 6, 6, 6, 5],
+        "column_counts": [3, 4, 6, 6, 6, 6],
+        "entrance": {
+          "row": 4,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, 3, null, null],
+          [null, null, null, null, null, null],
+          [null, null, 12, null, null, null],
+          [5, null, null, null, 5, null],
+          [null, 9, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 9, 12, 9, 12],
+        [0, 0, 10, 3, 6, 10],
+        [9, 5, 6, 9, 12, 10],
+        [3, 5, 12, 10, 3, 6],
+        [5, 5, 6, 3, 5, 12],
+        [0, 9, 5, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P6",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=6",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 6,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [5, 4, 4, 6, 6, 6],
+        "column_counts": [5, 4, 6, 6, 6, 4],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [6, null, null, 10, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, 10],
+          [null, 9, null, null, null, null],
+          [null, null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 12, 9, 12, 0],
+        [6, 0, 10, 10, 10, 0],
+        [0, 0, 10, 10, 3, 12],
+        [9, 5, 6, 3, 12, 10],
+        [10, 9, 12, 9, 6, 10],
+        [3, 6, 3, 6, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P7",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=7",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 7,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [2, 6, 3, 4, 4, 6],
+        "column_counts": [6, 6, 2, 2, 4, 5],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [12, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, 9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 0, 0, 0, 0],
+        [10, 3, 5, 5, 5, 12],
+        [3, 12, 0, 0, 0, 10],
+        [12, 10, 0, 0, 9, 6],
+        [10, 10, 0, 0, 3, 12],
+        [3, 6, 9, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P8",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=8",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 8,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 4, 6, 3, 4, 3],
+        "column_counts": [3, 1, 3, 5, 6, 6],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null, null],
+          [null, null, null, 3, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, 9, null, null],
+          [null, null, null, null, null, null],
+          [null, null, 10, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 9, 5, 12],
+        [10, 0, 0, 3, 12, 10],
+        [3, 5, 5, 5, 6, 10],
+        [0, 0, 0, 9, 12, 10],
+        [0, 0, 9, 6, 10, 10],
+        [0, 0, 10, 0, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P9",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=9",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 9,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 2, 5, 5, 6, 5],
+        "column_counts": [1, 6, 5, 5, 6, 4],
+        "entrance": {
+          "row": 4,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, 9, null, null, null, null],
+          [5, null, null, 6, null, null],
+          [null, 9, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12, 0],
+        [0, 10, 0, 0, 10, 0],
+        [0, 3, 5, 12, 3, 12],
+        [0, 9, 12, 10, 9, 6],
+        [5, 6, 3, 6, 3, 12],
+        [0, 9, 5, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P10",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=10",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 10,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [2, 6, 4, 3, 6, 1],
+        "column_counts": [4, 3, 4, 4, 3, 4],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, 12, null, null],
+          [null, null, null, null, null, null],
+          [6, 3, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [10, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 9, 12, 0, 0],
+        [9, 12, 10, 3, 5, 12],
+        [6, 3, 6, 0, 0, 10],
+        [0, 0, 0, 9, 12, 10],
+        [9, 5, 5, 6, 3, 6],
+        [10, 0, 0, 0, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P11",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=11",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 11,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [1, 6, 3, 6, 3, 5],
+        "column_counts": [5, 3, 4, 4, 4, 4],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, 9, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 12, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 0, 0, 0],
+        [3, 5, 5, 5, 5, 12],
+        [0, 0, 9, 12, 0, 10],
+        [9, 5, 6, 3, 12, 10],
+        [10, 0, 0, 0, 3, 6],
+        [3, 5, 5, 5, 12, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P12",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=12",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 12,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 2, 5, 5, 6, 5],
+        "column_counts": [4, 6, 5, 4, 6, 2],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [6, null, null, null, 12, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12, 0],
+        [0, 10, 0, 0, 10, 0],
+        [9, 6, 9, 5, 6, 0],
+        [6, 9, 6, 9, 12, 0],
+        [9, 6, 9, 6, 3, 12],
+        [3, 5, 6, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P13",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=13",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 13,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [6, 5, 3, 3, 5, 5],
+        "column_counts": [2, 4, 3, 6, 6, 6],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null, null],
+          [null, null, null, 3, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 5, null],
+          [null, null, null, null, null, null],
+          [null, null, null, 12, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 9, 5, 12, 9, 12],
+        [3, 6, 0, 3, 6, 10],
+        [0, 0, 0, 9, 5, 6],
+        [0, 0, 0, 3, 5, 12],
+        [0, 9, 5, 5, 12, 10],
+        [0, 3, 5, 12, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P14",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=14",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 14,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [3, 6, 6, 5, 1, 5],
+        "column_counts": [6, 4, 4, 4, 5, 3],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null, null],
+          [null, null, null, 6, null, null],
+          [null, null, null, null, null, null],
+          [9, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 12, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 0, 9, 12, 0],
+        [10, 9, 5, 6, 3, 12],
+        [3, 6, 9, 5, 12, 10],
+        [9, 5, 6, 0, 3, 6],
+        [10, 0, 0, 0, 0, 0],
+        [3, 5, 5, 5, 12, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P15",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=15",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 15,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [2, 5, 3, 1, 4, 4],
+        "column_counts": [1, 2, 3, 3, 4, 6],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [5, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, 12, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 0, 0, 9, 12],
+        [0, 9, 5, 5, 6, 10],
+        [5, 6, 0, 0, 0, 10],
+        [0, 0, 0, 0, 0, 10],
+        [0, 0, 9, 5, 12, 10],
+        [0, 0, 3, 12, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P16",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=16",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 16,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [6, 3, 3, 6, 6, 5],
+        "column_counts": [5, 4, 4, 4, 6, 6],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [6, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 3, null],
+          [null, 10, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 5, 5, 5, 12],
+        [10, 0, 0, 0, 9, 6],
+        [6, 0, 0, 0, 3, 12],
+        [9, 5, 5, 12, 9, 6],
+        [3, 12, 9, 6, 3, 12],
+        [0, 10, 3, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P17",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=17",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 17,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [5, 4, 4, 3, 3, 2],
+        "column_counts": [4, 4, 1, 5, 5, 2],
+        "entrance": {
+          "row": 4,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, 12],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [6, null, null, null, null, null],
+          [null, null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 5, 5, 12, 0],
+        [3, 12, 0, 0, 3, 12],
+        [0, 10, 0, 9, 5, 6],
+        [9, 6, 0, 10, 0, 0],
+        [6, 0, 0, 3, 12, 0],
+        [0, 0, 0, 9, 6, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P18",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=18",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 18,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [6, 4, 3, 4, 5, 3],
+        "column_counts": [1, 3, 5, 6, 6, 4],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [5, null, null, null, null, null],
+          [null, null, null, 5, null, null],
+          [null, null, 3, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, 10, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [5, 5, 5, 5, 5, 12],
+        [0, 0, 9, 5, 5, 6],
+        [0, 0, 3, 5, 12, 0],
+        [0, 0, 9, 12, 3, 12],
+        [0, 9, 6, 10, 9, 6],
+        [0, 10, 0, 3, 6, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P19",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=19",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 19,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [2, 3, 6, 4, 4, 2],
+        "column_counts": [4, 5, 5, 1, 2, 4],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [12, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 12, 0, 0, 0],
+        [9, 6, 10, 0, 0, 0],
+        [3, 12, 3, 5, 5, 12],
+        [12, 3, 12, 0, 0, 10],
+        [3, 5, 6, 0, 0, 10],
+        [0, 0, 0, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P20",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=20",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 20,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 6, 5, 3, 3, 4],
+        "column_counts": [2, 6, 3, 6, 6, 2],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [6, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 6, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 0, 9, 12, 0],
+        [6, 3, 5, 6, 3, 12],
+        [0, 9, 5, 12, 9, 6],
+        [0, 10, 0, 3, 6, 0],
+        [0, 10, 0, 9, 12, 0],
+        [0, 3, 5, 6, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P21",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=21",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 21,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 5, 3, 4, 4, 3],
+        "column_counts": [1, 5, 4, 2, 5, 6],
+        "entrance": {
+          "row": 4,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, 12],
+          [5, null, null, null, null, null],
+          [null, null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 12, 0, 9, 12],
+        [0, 10, 3, 5, 6, 10],
+        [0, 10, 0, 0, 9, 6],
+        [0, 3, 12, 0, 3, 12],
+        [5, 5, 6, 0, 0, 10],
+        [0, 0, 0, 9, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P22",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=22",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 22,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [2, 3, 4, 5, 3, 2],
+        "column_counts": [2, 5, 4, 2, 3, 3],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [6, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 0, 0, 0, 0],
+        [6, 3, 12, 0, 0, 0],
+        [0, 9, 6, 9, 12, 0],
+        [0, 10, 9, 6, 3, 12],
+        [0, 3, 6, 0, 0, 10],
+        [0, 0, 0, 0, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P23",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=23",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 23,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [5, 5, 5, 2, 6, 5],
+        "column_counts": [4, 5, 2, 5, 6, 6],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [12, null, null, null, 5, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [null, 12, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 5, 12],
+        [12, 10, 0, 9, 5, 6],
+        [3, 6, 0, 3, 5, 12],
+        [0, 0, 0, 0, 9, 6],
+        [9, 5, 5, 12, 3, 12],
+        [3, 12, 0, 3, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_6x6_V1-B1-P24",
+      "difficulty": "medium",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_6x6&volumeNumber=1&bookNumber=1&puzzleNumber=24",
+        "pdf": "docs/TRACKS_medium_v1_b001.pdf",
+        "number": 24,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 6,
+        "height": 6,
+        "row_counts": [4, 3, 3, 4, 2, 2],
+        "column_counts": [2, 2, 3, 4, 5, 2],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 5,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null],
+          [null, null, null, null, null, null],
+          [6, null, null, null, null, null],
+          [null, null, null, null, null, 6],
+          [null, null, null, null, null, null],
+          [null, null, null, null, 12, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12, 0],
+        [9, 6, 0, 0, 10, 0],
+        [6, 0, 0, 0, 3, 12],
+        [0, 0, 9, 5, 5, 6],
+        [0, 0, 3, 12, 0, 0],
+        [0, 0, 0, 3, 12, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P1",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=1",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 1,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [8, 7, 5, 2, 4, 6, 7, 5],
+        "column_counts": [6, 8, 4, 2, 7, 6, 7, 4],
+        "entrance": {
+          "row": 5,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 12, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [12, null, null, null, null, null, 3, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, 9, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 9, 5, 5, 5, 5, 12],
+        [10, 3, 6, 0, 9, 5, 5, 6],
+        [3, 12, 0, 0, 3, 5, 12, 0],
+        [0, 10, 0, 0, 0, 0, 10, 0],
+        [0, 10, 0, 0, 9, 12, 10, 0],
+        [12, 10, 0, 0, 10, 10, 3, 12],
+        [10, 3, 12, 0, 10, 3, 5, 6],
+        [3, 5, 6, 9, 6, 0, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P2",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=2",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 2,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [4, 7, 7, 6, 7, 7, 6, 7],
+        "column_counts": [7, 8, 6, 8, 8, 5, 7, 2],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [12, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, 3, null, null, null, null],
+          [3, null, 6, null, null, null, 10, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, 12, null, null, null, null, null],
+          [9, null, null, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12, 0, 0, 0],
+        [12, 10, 0, 9, 6, 9, 5, 12],
+        [10, 10, 0, 10, 9, 6, 9, 6],
+        [10, 3, 12, 3, 6, 0, 10, 0],
+        [3, 5, 6, 9, 5, 12, 10, 0],
+        [9, 5, 5, 6, 9, 6, 10, 0],
+        [3, 5, 12, 9, 6, 0, 10, 0],
+        [9, 5, 6, 3, 5, 5, 6, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P3",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 3,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [5, 7, 8, 8, 5, 7, 6, 4],
+        "column_counts": [2, 5, 6, 7, 8, 8, 7, 7],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 6,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, 5, null, null, null],
+          [12, null, null, null, null, null, 6, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, 9, null, null, 5, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, 10, null, null, null],
+          [null, null, null, null, null, null, 9, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 0, 9, 5, 5, 5, 12],
+        [0, 9, 12, 3, 5, 5, 12, 10],
+        [12, 10, 10, 9, 12, 9, 6, 10],
+        [3, 6, 3, 6, 3, 6, 9, 6],
+        [0, 0, 9, 5, 5, 5, 6, 0],
+        [0, 9, 6, 9, 12, 9, 5, 12],
+        [0, 3, 5, 6, 10, 10, 0, 10],
+        [0, 0, 0, 0, 3, 6, 9, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P4",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=4",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 4,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [3, 3, 5, 6, 6, 6, 8, 7],
+        "column_counts": [4, 8, 7, 8, 4, 6, 5, 2],
+        "entrance": {
+          "row": 6,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 6,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, 12, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, 5, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, 3, null, null, null, null, null, null],
+          [12, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12, 0, 0, 0, 0],
+        [0, 10, 0, 3, 12, 0, 0, 0],
+        [0, 3, 5, 12, 3, 12, 0, 0],
+        [9, 5, 5, 6, 0, 3, 12, 0],
+        [3, 12, 9, 12, 0, 9, 6, 0],
+        [0, 3, 6, 10, 0, 3, 5, 12],
+        [12, 9, 12, 3, 5, 12, 9, 6],
+        [3, 6, 3, 5, 5, 6, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P5",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=5",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 5,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [8, 8, 7, 4, 5, 8, 5, 8],
+        "column_counts": [6, 6, 5, 7, 8, 8, 5, 8],
+        "entrance": {
+          "row": 5,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, 3, null, null, null, null, null, null],
+          [null, null, null, null, 5, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [12, null, null, null, null, 10, null, null],
+          [null, null, null, null, null, null, null, null],
+          [9, null, null, null, 6, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 9, 12, 9, 12, 9, 12],
+        [10, 3, 6, 3, 6, 3, 6, 10],
+        [3, 5, 5, 5, 5, 12, 0, 10],
+        [0, 0, 0, 9, 5, 6, 0, 10],
+        [0, 0, 0, 10, 9, 12, 9, 6],
+        [12, 9, 5, 6, 10, 10, 3, 12],
+        [3, 6, 0, 0, 10, 10, 0, 10],
+        [9, 5, 5, 5, 6, 3, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P6",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=6",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 6,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [2, 5, 7, 5, 6, 6, 7, 5],
+        "column_counts": [3, 6, 6, 4, 7, 4, 7, 6],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 5,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 12, null],
+          [5, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [3, null, null, null, null, 5, null, null],
+          [null, null, null, null, 5, null, null, null],
+          [null, null, null, null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 0, 9, 12, 0, 0, 0],
+        [0, 0, 9, 6, 3, 5, 12, 0],
+        [5, 12, 3, 5, 12, 0, 3, 12],
+        [0, 3, 12, 0, 10, 0, 9, 6],
+        [9, 5, 6, 0, 10, 0, 3, 12],
+        [3, 12, 0, 0, 3, 5, 12, 10],
+        [0, 10, 9, 5, 5, 5, 6, 10],
+        [0, 3, 6, 0, 0, 9, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P7",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=7",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 7,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [7, 6, 6, 6, 5, 5, 4, 5],
+        "column_counts": [4, 7, 5, 7, 7, 6, 6, 2],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 1,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [5, null, null, null, 6, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, 9, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, 3, null, null, null, 6, null],
+          [null, 9, null, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12, 9, 5, 5, 12],
+        [5, 6, 0, 3, 6, 0, 9, 6],
+        [9, 12, 0, 9, 5, 5, 6, 0],
+        [10, 3, 5, 6, 9, 12, 0, 0],
+        [3, 12, 0, 0, 10, 3, 12, 0],
+        [0, 3, 12, 9, 6, 0, 10, 0],
+        [0, 0, 3, 6, 0, 9, 6, 0],
+        [0, 9, 5, 5, 5, 6, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P8",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=8",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 8,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [8, 5, 8, 7, 6, 3, 5, 1],
+        "column_counts": [3, 4, 4, 5, 6, 7, 7, 7],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 3,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, 12, null, null],
+          [6, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 9, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, 10, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 5, 5, 5, 5, 5, 12],
+        [10, 0, 0, 0, 9, 12, 9, 6],
+        [6, 9, 5, 5, 6, 10, 3, 12],
+        [0, 10, 9, 5, 12, 3, 5, 6],
+        [0, 3, 6, 0, 3, 12, 9, 12],
+        [0, 0, 0, 0, 0, 3, 6, 10],
+        [0, 0, 0, 9, 5, 5, 5, 6],
+        [0, 0, 0, 10, 0, 0, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P9",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=9",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 9,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [6, 6, 4, 8, 8, 6, 6, 7],
+        "column_counts": [5, 7, 5, 8, 8, 8, 8, 2],
+        "entrance": {
+          "row": 5,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 6,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, 5, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, 10, null, null, null, null, null, null],
+          [6, null, null, 10, null, 10, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, 6, null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 5, 5, 12, 0],
+        [0, 3, 5, 12, 9, 5, 6, 0],
+        [0, 0, 0, 10, 10, 9, 12, 0],
+        [9, 12, 9, 6, 10, 10, 3, 12],
+        [10, 10, 3, 12, 10, 10, 9, 6],
+        [6, 10, 0, 10, 10, 10, 10, 0],
+        [9, 6, 0, 10, 10, 10, 10, 0],
+        [3, 5, 5, 6, 3, 6, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P10",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=10",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 10,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [7, 7, 6, 6, 7, 8, 3, 6],
+        "column_counts": [7, 2, 5, 7, 7, 8, 7, 7],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 0,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 5, null],
+          [null, null, null, null, 3, null, null, null],
+          [null, null, null, null, null, null, 5, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 12, null],
+          [null, null, null, null, null, null, null, null],
+          [9, null, null, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 0, 9, 5, 5, 5, 5, 12],
+        [10, 0, 3, 12, 9, 5, 5, 6],
+        [10, 0, 0, 10, 3, 5, 5, 12],
+        [10, 0, 0, 3, 12, 9, 5, 6],
+        [10, 0, 9, 12, 10, 3, 5, 12],
+        [3, 5, 6, 3, 6, 9, 12, 10],
+        [0, 0, 0, 0, 0, 10, 3, 6],
+        [9, 5, 5, 5, 5, 6, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P11",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=11",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 11,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [8, 8, 6, 8, 8, 3, 3, 2],
+        "column_counts": [5, 4, 4, 7, 8, 8, 5, 5],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 4,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, 12, null, null],
+          [6, null, null, null, null, null, null, null],
+          [null, null, null, null, 5, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, 5, null, null, null],
+          [null, null, null, null, 9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 12, 9, 12, 9, 5, 5, 12],
+        [10, 3, 6, 10, 3, 12, 9, 6],
+        [6, 0, 0, 3, 5, 6, 3, 12],
+        [9, 5, 5, 5, 5, 5, 12, 10],
+        [3, 5, 5, 5, 5, 12, 3, 6],
+        [0, 0, 0, 9, 5, 6, 0, 0],
+        [0, 0, 0, 3, 5, 12, 0, 0],
+        [0, 0, 0, 0, 9, 6, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_8x8_V1-B1-P12",
+      "difficulty": "hard",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_8x8&volumeNumber=1&bookNumber=1&puzzleNumber=12",
+        "pdf": "docs/TRACKS_hard_v1_b001.pdf",
+        "number": 12,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 8,
+        "height": 8,
+        "row_counts": [6, 4, 4, 6, 7, 6, 4, 4],
+        "column_counts": [7, 1, 3, 8, 8, 7, 5, 2],
+        "entrance": {
+          "row": 6,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 5,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, 6, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null],
+          [null, null, null, 5, null, 5, null, null],
+          [null, null, null, null, null, null, null, null],
+          [6, null, null, null, null, null, null, null],
+          [null, null, null, null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 5, 12, 9, 12, 0, 0],
+        [10, 0, 0, 3, 6, 10, 0, 0],
+        [10, 0, 0, 9, 5, 6, 0, 0],
+        [10, 0, 0, 3, 5, 5, 5, 12],
+        [10, 0, 9, 5, 5, 5, 5, 6],
+        [10, 0, 3, 12, 9, 5, 12, 0],
+        [6, 0, 0, 10, 10, 0, 10, 0],
+        [0, 0, 0, 3, 6, 9, 6, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P1",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=1",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 1,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [4, 7, 10, 8, 8, 9, 6, 2],
+        "column_counts": [5, 5, 6, 7, 6, 5, 5, 7, 5, 3],
+        "entrance": {
+          "row": 6,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 6,
+          "side": "S"
+        },
+        "givens": [
+          [null, 5, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, 6, null],
+          [null, null, null, 5, null, null, null, null, null, null],
+          [null, null, 9, null, 10, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [6, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 5, 12, 0, 0, 0, 0, 0, 0],
+        [10, 0, 0, 3, 12, 0, 9, 12, 9, 12],
+        [3, 12, 9, 5, 6, 9, 6, 3, 6, 10],
+        [0, 10, 3, 5, 12, 10, 0, 9, 5, 6],
+        [0, 10, 9, 12, 10, 3, 12, 3, 12, 0],
+        [9, 6, 10, 3, 6, 9, 6, 9, 6, 0],
+        [6, 0, 3, 5, 5, 6, 0, 10, 0, 0],
+        [0, 0, 0, 0, 0, 0, 9, 6, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P2",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=2",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 2,
+        "puzzle_page": 1,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [9, 9, 10, 10, 10, 9, 2, 1],
+        "column_counts": [6, 6, 6, 6, 6, 6, 6, 8, 7, 3],
+        "entrance": {
+          "row": 5,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 7,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, 10, 10, null, null, 6, null, null],
+          [null, 10, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, 9, null, null, null, null, null, null, null],
+          [6, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, 10, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 12, 9, 12, 9, 12, 9, 12, 0],
+        [10, 9, 6, 10, 10, 10, 3, 6, 10, 0],
+        [10, 10, 9, 6, 3, 6, 9, 12, 3, 12],
+        [10, 10, 3, 5, 12, 9, 6, 3, 12, 10],
+        [10, 10, 9, 12, 10, 10, 9, 12, 3, 6],
+        [6, 3, 6, 3, 6, 3, 6, 3, 12, 0],
+        [0, 0, 0, 0, 0, 0, 0, 9, 6, 0],
+        [0, 0, 0, 0, 0, 0, 0, 10, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P3",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 3,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [9, 8, 10, 6, 8, 7, 5, 6],
+        "column_counts": [7, 8, 5, 6, 4, 7, 5, 7, 7, 3],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 8,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, 12, null, null],
+          [12, null, null, null, 6, null, null, null, null, null],
+          [null, null, null, null, null, 6, null, null, null, null],
+          [null, 10, null, null, null, null, null, null, null, null],
+          [null, null, null, 10, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12, 9, 5, 12, 9, 12],
+        [12, 10, 0, 9, 6, 10, 0, 3, 6, 10],
+        [10, 10, 9, 6, 9, 6, 9, 5, 5, 6],
+        [10, 10, 10, 9, 6, 0, 10, 0, 0, 0],
+        [10, 10, 10, 10, 0, 9, 6, 9, 12, 0],
+        [10, 10, 3, 6, 0, 10, 0, 10, 10, 0],
+        [10, 10, 0, 0, 0, 10, 0, 10, 10, 0],
+        [3, 6, 0, 0, 0, 3, 5, 6, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P4",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=4",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 4,
+        "puzzle_page": 2,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [9, 6, 10, 8, 9, 9, 6, 7],
+        "column_counts": [5, 4, 6, 8, 6, 7, 8, 8, 7, 5],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [5, null, null, 9, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 6, null, null, 10],
+          [null, null, null, null, 3, null, null, null, null, null],
+          [null, null, null, null, null, null, null, 10, null, 10],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, 5, null, 5, null, null],
+          [null, null, 9, null, null, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [5, 5, 12, 9, 5, 5, 5, 5, 12, 0],
+        [0, 0, 3, 6, 0, 0, 9, 12, 3, 12],
+        [9, 5, 5, 12, 9, 5, 6, 3, 12, 10],
+        [10, 0, 0, 10, 3, 5, 12, 9, 6, 10],
+        [10, 9, 12, 3, 5, 12, 10, 10, 0, 10],
+        [3, 6, 3, 12, 0, 3, 6, 3, 5, 6],
+        [0, 0, 0, 3, 5, 5, 5, 5, 12, 0],
+        [0, 0, 9, 5, 5, 5, 5, 5, 6, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P5",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=5",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 5,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [7, 10, 9, 8, 10, 10, 9, 2],
+        "column_counts": [7, 7, 7, 5, 6, 7, 7, 8, 6, 5],
+        "entrance": {
+          "row": 4,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 7,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, 5, null, null],
+          [null, null, null, 12, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [6, 10, null, null, null, null, 10, null, null, null],
+          [null, null, null, null, 5, null, null, null, null, null],
+          [null, null, null, null, null, null, null, 5, null, null],
+          [null, null, null, null, null, null, null, 9, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 12, 0, 0, 9, 5, 5, 12, 0],
+        [3, 12, 3, 12, 9, 6, 9, 12, 3, 12],
+        [9, 6, 9, 6, 10, 9, 6, 10, 0, 10],
+        [10, 9, 6, 0, 10, 10, 9, 6, 0, 10],
+        [6, 10, 9, 5, 6, 10, 10, 9, 12, 10],
+        [9, 6, 10, 9, 5, 6, 3, 6, 3, 6],
+        [3, 5, 6, 3, 5, 5, 5, 5, 12, 0],
+        [0, 0, 0, 0, 0, 0, 0, 9, 6, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P6",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=6",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 6,
+        "puzzle_page": 3,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [6, 8, 8, 10, 7, 10, 6, 7],
+        "column_counts": [4, 3, 4, 6, 7, 8, 8, 7, 7, 8],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 6,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [5, null, 6, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, 10, null, 10],
+          [null, null, null, null, null, null, null, null, 10, null],
+          [null, null, null, null, 10, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 0, 0, 9, 12, 9, 12, 0, 9, 12],
+        [0, 0, 9, 6, 3, 6, 3, 12, 10, 10],
+        [5, 5, 6, 0, 0, 9, 12, 10, 10, 10],
+        [9, 5, 5, 5, 5, 6, 10, 10, 10, 10],
+        [10, 0, 0, 0, 9, 12, 3, 6, 10, 10],
+        [3, 5, 5, 12, 10, 3, 12, 9, 6, 10],
+        [0, 0, 0, 10, 3, 12, 3, 6, 0, 10],
+        [0, 0, 0, 3, 5, 6, 9, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P7",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=7",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 7,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [10, 8, 7, 8, 7, 8, 6, 6],
+        "column_counts": [8, 7, 3, 5, 8, 5, 7, 7, 6, 4],
+        "entrance": {
+          "row": 0,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 6,
+          "side": "S"
+        },
+        "givens": [
+          [12, null, null, 5, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, 3, null, 6, null, null, null, null],
+          [null, 5, null, null, null, null, 10, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, 5, null],
+          [null, null, null, null, null, null, 10, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [12, 9, 5, 5, 12, 9, 5, 5, 5, 12],
+        [10, 10, 0, 9, 6, 10, 0, 9, 5, 6],
+        [3, 6, 0, 3, 5, 6, 9, 6, 0, 0],
+        [9, 5, 5, 5, 12, 0, 10, 9, 12, 0],
+        [3, 12, 0, 0, 3, 5, 6, 10, 10, 0],
+        [9, 6, 0, 0, 9, 5, 5, 6, 3, 12],
+        [10, 0, 0, 0, 10, 0, 9, 5, 5, 6],
+        [3, 5, 5, 5, 6, 0, 10, 0, 0, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P8",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=8",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 8,
+        "puzzle_page": 4,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [5, 8, 8, 9, 7, 4, 8, 7],
+        "column_counts": [2, 4, 7, 7, 8, 6, 7, 3, 6, 6],
+        "entrance": {
+          "row": 2,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 8,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, 5, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [12, null, null, null, 9, null, null, null, null, null],
+          [null, 12, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 9, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, 10, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 12, 9, 12, 0, 0, 0, 0],
+        [0, 3, 12, 3, 6, 3, 12, 0, 9, 12],
+        [12, 0, 3, 12, 9, 12, 10, 0, 10, 10],
+        [3, 12, 9, 6, 10, 3, 6, 0, 10, 10],
+        [0, 3, 6, 0, 10, 0, 9, 5, 6, 10],
+        [0, 0, 0, 9, 6, 0, 10, 0, 0, 10],
+        [0, 0, 9, 6, 9, 12, 3, 12, 9, 6],
+        [0, 0, 3, 5, 6, 3, 5, 6, 10, 0]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P9",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=9",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 9,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [6, 7, 6, 8, 8, 10, 9, 9],
+        "column_counts": [5, 8, 7, 6, 7, 5, 6, 8, 8, 3],
+        "entrance": {
+          "row": 5,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 6,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [10, null, null, null, null, null, null, 10, null, null],
+          [null, null, null, null, null, null, 10, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [12, null, null, null, null, 9, null, null, null, null],
+          [null, null, null, null, 6, null, null, null, null, null],
+          [null, null, null, null, null, null, 9, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 12, 0, 0, 9, 12, 0],
+        [9, 6, 0, 0, 3, 5, 12, 10, 10, 0],
+        [10, 9, 12, 0, 0, 0, 10, 10, 10, 0],
+        [3, 6, 10, 9, 12, 0, 10, 10, 10, 0],
+        [0, 9, 6, 10, 3, 5, 6, 10, 10, 0],
+        [12, 3, 12, 3, 12, 9, 5, 6, 3, 12],
+        [3, 12, 10, 9, 6, 10, 0, 9, 12, 10],
+        [0, 3, 6, 3, 5, 6, 9, 6, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P10",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=10",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 10,
+        "puzzle_page": 5,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [10, 5, 7, 8, 8, 8, 7, 8],
+        "column_counts": [6, 4, 6, 6, 5, 8, 8, 6, 4, 8],
+        "entrance": {
+          "row": 5,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, 12, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, 10, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 6, null, null, null],
+          [6, null, null, null, null, null, null, null, 9, null],
+          [null, null, null, null, 12, null, null, null, null, null],
+          [null, null, 9, null, null, 6, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 5, 5, 5, 12, 9, 5, 5, 12],
+        [10, 0, 0, 0, 0, 10, 3, 12, 0, 10],
+        [10, 9, 12, 0, 0, 10, 9, 6, 0, 10],
+        [10, 10, 3, 5, 5, 6, 10, 0, 0, 10],
+        [10, 3, 12, 9, 5, 5, 6, 0, 0, 10],
+        [6, 0, 3, 6, 0, 9, 5, 12, 9, 6],
+        [0, 0, 0, 9, 12, 10, 9, 6, 3, 12],
+        [0, 0, 9, 6, 3, 6, 3, 5, 5, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P11",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=11",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 11,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [9, 9, 5, 9, 9, 10, 10, 10],
+        "column_counts": [4, 7, 8, 8, 8, 8, 6, 7, 7, 8],
+        "entrance": {
+          "row": 1,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, null, null, null, null, null, null, null],
+          [5, null, null, null, null, null, null, null, null, null],
+          [null, null, null, 9, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, 5, null, null],
+          [null, null, null, null, 5, 12, null, null, null, null],
+          [null, 6, null, 5, null, null, null, null, null, null],
+          [null, null, null, null, null, null, 10, null, 10, null],
+          [null, null, 9, null, null, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [0, 9, 5, 5, 5, 5, 5, 12, 9, 12],
+        [5, 6, 9, 5, 5, 12, 0, 3, 6, 10],
+        [0, 0, 10, 9, 5, 6, 0, 0, 0, 10],
+        [0, 9, 6, 3, 5, 5, 5, 5, 12, 10],
+        [0, 10, 9, 5, 5, 12, 9, 5, 6, 10],
+        [9, 6, 3, 5, 12, 10, 10, 9, 12, 10],
+        [10, 9, 5, 5, 6, 10, 10, 10, 10, 10],
+        [3, 6, 9, 5, 5, 6, 3, 6, 3, 6]
+      ]
+    },
+    {
+      "id": "KD_Tracks_10x8_V1-B1-P12",
+      "difficulty": "expert",
+      "source": {
+        "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=12",
+        "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+        "number": 12,
+        "puzzle_page": 6,
+        "answer_page": 7
+      },
+      "input": {
+        "width": 10,
+        "height": 8,
+        "row_counts": [10, 10, 10, 9, 4, 6, 6, 4],
+        "column_counts": [4, 7, 8, 6, 6, 8, 8, 4, 4, 4],
+        "entrance": {
+          "row": 3,
+          "col": 0,
+          "side": "W"
+        },
+        "exit": {
+          "row": 7,
+          "col": 2,
+          "side": "S"
+        },
+        "givens": [
+          [null, null, null, 9, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, 6, null],
+          [null, 6, null, null, null, 3, null, null, null, null],
+          [6, null, 9, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, null, null, null, null, null, null, null],
+          [null, null, null, 6, null, null, null, null, null, null],
+          [null, null, 12, null, null, null, null, null, null, null]
+        ]
+      },
+      "expected_solution": [
+        [9, 5, 12, 9, 5, 12, 9, 12, 9, 12],
+        [3, 12, 10, 3, 12, 10, 10, 3, 6, 10],
+        [9, 6, 3, 5, 6, 3, 6, 9, 12, 10],
+        [6, 0, 9, 5, 5, 12, 9, 6, 3, 6],
+        [0, 9, 6, 0, 0, 10, 10, 0, 0, 0],
+        [0, 3, 5, 12, 9, 6, 10, 0, 0, 0],
+        [0, 9, 5, 6, 3, 12, 10, 0, 0, 0],
+        [0, 3, 12, 0, 0, 3, 6, 0, 0, 0]
+      ]
+    }
+  ]
+}

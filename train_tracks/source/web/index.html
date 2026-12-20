@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132845">
+  <title>Train Tracks</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="mast-inner">
+      <div class="wordmark"><span class="rail-mark" aria-hidden="true"></span><h1>Train Tracks</h1></div>
+      <nav aria-label="Chế độ" class="modes">
+        <button type="button" data-mode="play" aria-pressed="true">Chơi</button>
+        <button type="button" data-mode="create" aria-pressed="false">Tạo đề</button>
+        <button type="button" data-mode="solve" aria-pressed="false">Giải</button>
+      </nav>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="table" aria-label="Bàn Train Tracks">
+      <header class="table-head">
+        <div><h2 id="board-name">Bàn chơi</h2><p id="board-size"></p></div>
+        <div class="source-controls" id="source-controls">
+          <select id="preset" aria-label="Chọn đề"></select>
+          <label class="button secondary file-label">Mở JSON<input type="file" id="import-json" accept=".json,application/json"></label>
+        </div>
+      </header>
+      <div class="board-wrap">
+        <div class="board" id="board">
+          <canvas id="grid" role="img" aria-label="Lưới Train Tracks với số hàng, số cột và hai cửa"></canvas>
+          <div class="board-targets" id="targets"></div>
+        </div>
+      </div>
+      <footer class="board-legend" id="board-legend">
+        <span><i class="sample fixed-sample"></i> Ray cho sẵn</span>
+        <span id="live-legend"><i class="sample live-sample"></i> Ray đang đặt</span>
+        <span id="empty-legend" hidden><i class="sample empty-sample"></i> Cạnh trống</span>
+      </footer>
+    </section>
+    <aside class="controls" aria-label="Điều khiển">
+      <section id="play-panel" class="panel">
+        <h2>Đặt đường ray</h2>
+        <p>Bấm vào cạnh chung giữa hai ô để đặt hoặc xóa ray. Nối A với B và khớp số ô có ray ở từng hàng, từng cột.</p>
+        <div class="actions">
+          <button id="check" class="button primary" type="button">Kiểm tra</button>
+          <button id="reset" class="button secondary" type="button">Đặt lại</button>
+        </div>
+      </section>
+      <section id="create-panel" class="panel" hidden>
+        <h2>Tạo đề</h2>
+        <div class="create-tabs" aria-label="Cách tạo đề">
+          <button type="button" data-create="manual" aria-pressed="true">Nhập tay</button>
+          <button type="button" data-create="auto" aria-pressed="false">Tự sinh</button>
+        </div>
+        <form id="manual-form">
+          <div class="split">
+            <label>Số hàng<input name="height" type="number" min="1" required value="4"></label>
+            <label>Số cột<input name="width" type="number" min="1" required value="4"></label>
+          </div>
+          <button class="button secondary" type="submit">Đổi kích thước</button>
+        </form>
+        <div id="manual-controls">
+          <label>Số ô theo hàng<input id="row-counts" placeholder="1, 1, 4, 2"></label>
+          <label>Số ô theo cột<input id="col-counts" placeholder="3, 1, 2, 2"></label>
+          <label>Công cụ đặt trên lưới
+            <select id="piece">
+              <optgroup label="Ray cố định">
+                <option value="">Xóa ray</option>
+                <option value="5">─ Ngang</option>
+                <option value="10">│ Dọc</option>
+                <option value="3">└ Trên – phải</option>
+                <option value="6">┘ Trên – trái</option>
+                <option value="9">┌ Dưới – phải</option>
+                <option value="12">┐ Dưới – trái</option>
+              </optgroup>
+              <optgroup label="Cửa biên"><option value="entrance">Đặt cửa A</option><option value="exit">Đặt cửa B</option></optgroup>
+            </select>
+          </label>
+          <p id="editor-hint"></p>
+        </div>
+        <form id="auto-form" hidden>
+          <div class="split">
+            <label>Số hàng<input name="height" type="number" min="1" required value="4"></label>
+            <label>Số cột<input name="width" type="number" min="1" required value="6"></label>
+          </div>
+          <label>Seed <span>(tùy chọn)</span><input name="seed" type="number" step="1"></label>
+          <button class="button primary" type="submit">Sinh đề</button>
+        </form>
+        <div class="actions" id="draft-actions">
+          <button class="button primary" id="use-draft" type="button">Chơi đề này</button>
+          <button class="button secondary" id="export-draft" type="button">Tải JSON</button>
+        </div>
+      </section>
+      <section id="solve-panel" class="panel" hidden>
+        <h2>Giải tự động</h2>
+        <label>Thuật toán
+          <select id="method">
+            <option value="dfs">DFS cơ bản</option>
+            <option value="backtracking">Backtracking thuần</option>
+            <option value="backtracking-bfs" selected>Backtracking + BFS</option>
+          </select>
+        </label>
+        <button id="solve" class="button primary" type="button">Chạy solver</button>
+        <div id="replay" hidden>
+          <dl class="metrics"><div><dt>Nút đã duyệt</dt><dd id="nodes"></dd></div><div><dt>Thời gian</dt><dd id="elapsed"></dd></div></dl>
+          <output id="step-state"></output>
+          <label class="replay-range">Bước giải<input id="frame" type="range" min="0" max="0" value="0"></label>
+          <div class="actions replay-actions">
+            <button id="previous" type="button" class="button secondary" aria-label="Bước trước">‹</button>
+            <button id="toggle" type="button" class="button secondary">Phát</button>
+            <button id="next" type="button" class="button secondary" aria-label="Bước tiếp">›</button>
+          </div>
+          <label>Tốc độ<select id="speed"><option value="1">1×</option><option value="2">2×</option><option value="0.5">0,5×</option></select></label>
+          <a id="download-gif" class="button secondary" download>Tải GIF</a>
+        </div>
+      </section>
+      <div id="status" role="status" aria-live="polite"></div>
+    </aside>
+  </main>
+</body>
+</html>

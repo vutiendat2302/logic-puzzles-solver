@@ -1,0 +1,155 @@
+% !TEX program = pdflatex
+% From the project root: latexmk -pdf -cd slide/main.tex
+\documentclass[10pt,aspectratio=43]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{tgpagella}
+\usepackage{tgheros}
+\usepackage[scaled=0.84]{inconsolata}
+\renewcommand{\familydefault}{\sfdefault}
+\usefonttheme{professionalfonts}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[most]{tcolorbox}
+\usepackage[tracking=true]{microtype}
+\usepackage{algpseudocode}
+
+\algrenewcommand\algorithmiccomment[1]{\hfill{\fontsize{5.3}{6.3}\selectfont\color{MutedGray}\(\triangleright\) #1}}
+\algrenewcommand\alglinenumber[1]{{\fontsize{5.3}{6.3}\selectfont\color{MutedGray}#1:}}
+\newcommand{\st}[1]{{\textsf{\scalebox{0.80}[0.92]{\textls[-35]{#1}}}}}
+
+% ============================================================
+% Color Palette matching CV_slide.pdf
+% ============================================================
+\definecolor{NavyDark}{HTML}{1E344B}
+\definecolor{SlateBlue}{HTML}{4E6982}
+\definecolor{MutedGray}{HTML}{5B656F}
+\definecolor{BodyText}{HTML}{1F2328}
+\definecolor{CardBg}{HTML}{EEF2F7}
+\definecolor{CardHeader}{HTML}{E0E7F0}
+\definecolor{CardBorder}{HTML}{CFD5DB}
+\definecolor{MintBg}{HTML}{EBF6F3}
+\definecolor{MintHeader}{HTML}{D8EDE7}
+\definecolor{MintBorder}{HTML}{B3D8CD}
+\definecolor{MintTitle}{HTML}{126149}
+\definecolor{AccentRed}{HTML}{8E2929}
+\definecolor{WatermarkGray}{HTML}{DCE2E8}
+
+\setbeamercolor{normal text}{fg=BodyText,bg=white}
+\setbeamercolor{structure}{fg=NavyDark}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=16pt,text margin right=16pt}
+
+% ============================================================
+% Header & Footer matching CV_slide.pdf
+% ============================================================
+\setbeamercolor{slide bands}{fg=white,bg=NavyDark}
+\setbeamertemplate{headline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=4.2pt,dp=0pt]{slide bands}
+  \end{beamercolorbox}%
+}
+
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=9.5pt,dp=4.5pt,leftskip=16pt,rightskip=16pt]{slide bands}%
+    \fontsize{7}{8}\selectfont
+    Train Tracks\hfill\insertpagenumber/\insertdocumentendpage
+  \end{beamercolorbox}%
+}
+
+% Custom frametitle with optional subtitle
+\makeatletter
+\define@key{beamerframe}{subtitle}{\def\my@framesubtitle{#1}}
+\def\my@framesubtitle{}
+\BeforeBeginEnvironment{frame}{\def\my@framesubtitle{}}
+\setbeamertemplate{frametitle}{%
+  \vspace{3pt}%
+  {\rmfamily\bfseries\fontsize{11.5}{13.5}\selectfont\color{NavyDark}\insertframetitle}\par%
+  \ifx\my@framesubtitle\empty\else%
+    \vspace{1pt}%
+    {\fontsize{7.8}{9}\selectfont\color{MutedGray}\my@framesubtitle}\par%
+  \fi%
+  \vspace{2.5pt}%
+  {\color{CardBorder}\hrule height 0.5pt}%
+  \vspace{1pt}%
+}
+\makeatother
+
+% ============================================================
+% Card Environments matching CV_slide.pdf
+% ============================================================
+\newtcolorbox{cardbox}[2][]{%
+  enhanced,
+  colback=CardBg,
+  colframe=CardBorder,
+  colbacktitle=CardHeader,
+  coltitle=NavyDark,
+  fonttitle=\bfseries\fontsize{8.5}{10}\selectfont,
+  title={#2},
+  boxrule=0.55pt,
+  arc=3pt,
+  toptitle=3pt,
+  bottomtitle=2.5pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,
+  titlerule=0.45pt,
+  titlerule style={CardBorder},
+  fontupper=\fontsize{7.5}{9.5}\selectfont,
+  #1
+}
+
+\newtcolorbox{mintbox}[2][]{%
+  enhanced,
+  colback=MintBg,
+  colframe=MintBorder,
+  colbacktitle=MintHeader,
+  coltitle=MintTitle,
+  fonttitle=\bfseries\fontsize{8.5}{10}\selectfont,
+  title={#2},
+  boxrule=0.55pt,
+  arc=3pt,
+  toptitle=3pt,
+  bottomtitle=2.5pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,
+  titlerule=0.45pt,
+  titlerule style={MintBorder},
+  fontupper=\fontsize{7.5}{9.5}\selectfont,
+  #1
+}
+
+% Section Divider Helper
+\newcommand{\SectionSlide}[4]{%
+\begin{frame}
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=east,font=\fontsize{95}{95}\selectfont\bfseries,color=WatermarkGray] at ([xshift=-32pt,yshift=8pt]current page.east) {#1};
+  \end{tikzpicture}
+  \vspace{46pt}
+  \begin{flushleft}
+    {\bfseries\fontsize{9}{10}\selectfont\color{SlateBlue}#2}\\[-3pt]
+    {\color{NavyDark}\rule{34pt}{2pt}}\\[10pt]
+    {\rmfamily\bfseries\fontsize{15}{18}\selectfont\color{NavyDark}#3}\\[6pt]
+    {\fontsize{8.8}{12}\selectfont\color{MutedGray}#4}
+  \end{flushleft}
+\end{frame}%
+}
+
+\setbeamertemplate{itemize item}{\scriptsize\color{NavyDark}$\bullet$}
+\setbeamertemplate{itemize subitem}{\tiny\color{SlateBlue}$\blacktriangleright$}
+\setlength{\leftmargini}{10pt}
+\setlength{\leftmarginii}{9pt}
+
+\hypersetup{pdftitle={Tối ưu hóa bài toán Train Tracks},
+  pdfauthor={Vũ Tiến Đạt, Trần Đức Kiên, Tạ Văn Nghĩa}}
+
+\begin{document}
+
+\input{cover.tex}
+\input{introduction.tex}
+\input{dfs.tex}
+\input{backtracking.tex}
+
+\end{document}

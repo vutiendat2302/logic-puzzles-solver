@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "direction_bits": {
+    "N": 2,
+    "E": 1,
+    "S": 8,
+    "W": 4
+  },
+  "id": "KD_Tracks_10x8_V1-B1-P3",
+  "difficulty": "expert",
+  "source": {
+    "url": "https://krazydad.com/play/tracks/?kind=Tracks_10x8&volumeNumber=1&bookNumber=1&puzzleNumber=3",
+    "pdf": "docs/TRACKS_expert_v1_b001.pdf",
+    "number": 3,
+    "puzzle_page": 2,
+    "answer_page": 7
+  },
+  "input": {
+    "width": 10,
+    "height": 8,
+    "row_counts": [
+      9,
+      8,
+      10,
+      6,
+      8,
+      7,
+      5,
+      6
+    ],
+    "column_counts": [
+      7,
+      8,
+      5,
+      6,
+      4,
+      7,
+      5,
+      7,
+      7,
+      3
+    ],
+    "entrance": {
+      "row": 1,
+      "col": 0,
+      "side": "W"
+    },
+    "exit": {
+      "row": 7,
+      "col": 8,
+      "side": "S"
+    },
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12,
+        null,
+        null
+      ],
+      [
+        12,
+        null,
+        null,
+        null,
+        6,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        6,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        10,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        10,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        10,
+        null
+      ]
+    ]
+  },
+  "expected_solution": [
+    [
+      0,
+      9,
+      5,
+      5,
+      12,
+      9,
+      5,
+      12,
+      9,
+      12
+    ],
+    [
+      12,
+      10,
+      0,
+      9,
+      6,
+      10,
+      0,
+      3,
+      6,
+      10
+    ],
+    [
+      10,
+      10,
+      9,
+      6,
+      9,
+      6,
+      9,
+      5,
+      5,
+      6
+    ],
+    [
+      10,
+      10,
+      10,
+      9,
+      6,
+      0,
+      10,
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      10,
+      10,
+      10,
+      0,
+      9,
+      6,
+      9,
+      12,
+      0
+    ],
+    [
+      10,
+      10,
+      3,
+      6,
+      0,
+      10,
+      0,
+      10,
+      10,
+      0
+    ],
+    [
+      10,
+      10,
+      0,
+      0,
+      0,
+      10,
+      0,
+      10,
+      10,
+      0
+    ],
+    [
+      3,
+      6,
+      0,
+      0,
+      0,
+      3,
+      5,
+      6,
+      10,
+      0
+    ]
+  ]
+}
